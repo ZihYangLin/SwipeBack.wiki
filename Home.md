@@ -1,5 +1,11 @@
 Welcome to the SwipeBack wiki!
 
+# release 1.0.5:
+*   Fix the bug that the view register OnClickedListener.
+
+# release 1.0.4:
+*   Optimize the sliding experience..
+
 # release 1.0.3:
 *   Fix the bug of scroll.
 
