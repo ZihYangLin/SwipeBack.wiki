@@ -1,5 +1,8 @@
 Welcome to the SwipeBack wiki!
 
+# release 1.0.6:
+*   Fix the bug that the jar is not found.
+
 # release 1.0.5:
 *   Fix the bug that the view register OnClickedListener.
 
